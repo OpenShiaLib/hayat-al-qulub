@@ -4,19 +4,20 @@
 
 | metric | value |
 |---|---|
-| chapters | 220 |
-| blocks | 64442 |
-| source → extracted chars | 9,887,707 → 9,888,895 (-0.012% lost) |
+| chapters | 224 |
+| blocks | 62579 |
+| source → extracted chars | 9,884,979 → 9,888,589 (0.0% lost) |
 | print page markers | 6907 |
-| footnote refs / bodies | 12862 / 12849 |
+| footnote refs / bodies | 12856 / 12835 |
 
 ## Blocking (0)
 
 - none
 
-## Warnings (109)
+## Warnings (112)
 
-- duplicate chapter title x5: اشاره
+- duplicate chapter title x5: مشخصات کتاب
+- duplicate chapter title x2: جلد 1-2
 - duplicate chapter title x3: فهرست مطالب
 - duplicate chapter title x2: پيشگفتار
 - duplicate chapter title x2: باب اول: در بيان امور و احوالى چند كه در ميان جميع پيغمبران 
@@ -57,6 +58,7 @@
 - duplicate chapter title x2: باب سى و هفتم: در بيان احوال بعض از پادشاهان زمين است
 - duplicate chapter title x2: باب سى و هشتم: در بيان قصۀ هاروت و ماروت است
 - duplicate chapter title x3: فهرست مصادر تحقيق
+- duplicate chapter title x2: جلد 3-4
 - duplicate chapter title x2: باب اول: در بيان نسب شريف و خلقت با كرامت آن جناب
 - duplicate chapter title x2: باب دوم: در بيان بشاراتى است كه از انبياء و اوصياء عليهم الس
 - duplicate chapter title x2: باب سوم: در بيان تاريخ ولادت شريف حضرت سيد البشر صلّى اللّه 
@@ -121,10 +123,11 @@
 - duplicate chapter title x2: باب شصت و سوم: در بيان وصيت پيغمبر اكرم صلّى اللّه عليه و آل
 - duplicate chapter title x2: باب شصت و چهارم: در بيان كيفيت وقوع مصيبت كبرى و داهيۀ عظمى
 - duplicate chapter title x2: باب شصت و پنجم: در بیان احوالی چند است که بعد از دفن آن حضرت
-- 518 paragraph(s) shorter than 12 chars — check for fragments
-- 1 chapter(s) with <=2 blocks
+- 347 paragraph(s) shorter than 12 chars — check for fragments
+- 5 chapter(s) with <=2 blocks
 - back-matter chapter(s), decide keep/mark: فهرست مطالب; فهرست مصادر تحقيق; فهرست مطالب
-- 10 footnote reference(s) with no body (first: ch-017: ['1', '2'])
+- 29 footnote reference(s) with no body (first: ch-011: ['6'])
+- 12 orphan footnote body(ies) (first: ch-011: ['3'])
 
 ---
 Publish only when **Blocking = 0** (`tools/pipeline.py publish`).
