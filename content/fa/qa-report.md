@@ -5,10 +5,10 @@
 | metric | value |
 |---|---|
 | chapters | 224 |
-| blocks | 62315 |
-| source → extracted chars | 9,884,979 → 9,888,589 (0.0% lost) |
+| blocks | 37810 |
+| source → extracted chars | 9,389,790 → 9,391,795 (0.0% lost) |
 | print page markers | 6907 |
-| footnote refs / bodies | 12856 / 12823 |
+| footnote refs / bodies | 12862 / 12849 |
 
 ## Blocking (0)
 
@@ -123,10 +123,10 @@
 - duplicate chapter title x2: باب شصت و سوم: در بيان وصيت پيغمبر اكرم صلّى اللّه عليه و آل
 - duplicate chapter title x2: باب شصت و چهارم: در بيان كيفيت وقوع مصيبت كبرى و داهيۀ عظمى
 - duplicate chapter title x2: باب شصت و پنجم: در بیان احوالی چند است که بعد از دفن آن حضرت
-- 343 paragraph(s) shorter than 12 chars — check for fragments
+- 378 paragraph(s) shorter than 12 chars — check for fragments
 - 5 chapter(s) with <=2 blocks
 - back-matter chapter(s), decide keep/mark: فهرست مطالب; فهرست مصادر تحقيق; فهرست مطالب
-- 29 footnote reference(s) with no body (first: ch-011: ['6'])
+- 10 footnote reference(s) with no body (first: ch-017: ['1', '2'])
 
 ---
 Publish only when **Blocking = 0** (`tools/pipeline.py publish`).
